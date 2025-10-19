@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tree Soul Genesis (TSG) — Cyber Futuristic v3</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  * {margin: 0; padding: 0; box-sizing: border-box;}
+  body {
+    font-family: 'Orbitron', sans-serif;
+    color: #ccffcc;
+    background: radial-gradient(circle at center, #000 40%, #002000 100%);
+    overflow-x: hidden;
+    height: 100vh;
+  }
+
+  /* Aura partikel energi hijau */
+  canvas {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background: radial-gradient(circle at center, #001a00 0%, #000 100%);
+  }
+
+  header {
+    text-align: center;
+    padding: 80px 20px 40px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .logo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    animation: spin 12s linear infinite;
+    box-shadow: 0 0 25px #00ff80, 0 0 50px #00ff80 inset;
+  }
+
+  @keyframes spin {
+    0% {transform: rotateY(0deg);}
+    100% {transform: rotateY(360deg);}
+  }
+
+  h1 {
+    margin-top: 25px;
+    color: #00ff9d;
+    font-size: 2.2em;
+    text-shadow: 0 0 30px #00ff80;
+  }
+
+  h2 {
+    color: #aaffcc;
+    text-shadow: 0 0 15px #00ff80;
+    margin-bottom: 10px;
+  }
+
+  .btn {
+    display: inline-block;
+    background: #00ff80;
+    color: #000;
+    font-weight: bold;
+    padding: 15px 35px;
+    margin-top: 30px;
+    border-radius: 40px;
+    text-decoration: none;
+    box-shadow: 0 0 25px #00ff80;
+    transition: 0.3s;
+  }
+
+  .btn:hover {
+    background: #00ffaa;
+    box-shadow: 0 0 40px #00ff80, 0 0 80px #00ff80;
+  }
+
+  main {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: rgba(0, 40, 0, 0.75);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #00ff80;
+    z-index: 2;
+    position: relative;
+  }
+
+  section {
+    margin-bottom: 40px;
+  }
+
+  p, li, td {
+    line-height: 1.6;
+    font-size: 1em;
+  }
+
+  ul {margin-left: 20px;}
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #d8ffd8;
+    margin-top: 10px;
+  }
+
+  th, td {
+    border-bottom: 1px solid #00ff80;
+    padding: 10px;
+    text-align: left;
+  }
+
+  th {color: #00ff80;}
+
+  footer {
+    text-align: center;
+    color: #88ffaa;
+    padding: 30px;
+    border-top: 1px solid #00ff80;
+    background: rgba(0,20,0,0.8);
+    z-index: 2;
+    position: relative;
+  }
+
+  .whitepaper {
+    background: rgba(0, 20, 0, 0.85);
+    border-radius: 15px;
+    padding: 30px;
+    margin-top: 30px;
+    box-shadow: 0 0 25px #00ff80;
+  }
+
+  .whitepaper h3 {
+    color: #00ffaa;
+    margin-bottom: 10px;
+  }
+
+  a {color: #00ffaa;}
+  a:hover {color: #66ffcc;}
+</style>
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<header>
+  <img src="https://i.imgur.com/iUr2uWb.png" alt="Tree Soul Genesis Logo" class="logo">
+  <h1>Tree Soul Genesis (TSG)</h1>
+  <h2>Green Blockchain • Digital Energy • Sustainable Future</h2>
+  <a href="#whitepaper" class="btn">🌿 View Whitepaper</a>
+</header>
+
+<main>
+  <section id="whitepaper" class="whitepaper">
+    <h2>🌿 Tree Soul Genesis — Official Whitepaper v1.0 (2025)</h2>
+
+    <h3>Page 1 – Abstract & Vision</h3>
+    <p><strong>Tree Soul Genesis (TSG)</strong> is a sustainable crypto project designed to connect blockchain innovation with environmental regeneration. By combining green blockchain technology, NFT initiatives, and digital energy ecosystems, TSG aims to create a future where every transaction contributes to global sustainability.</p>
+    <p><em>“Green blockchain solutions empowering people to shape an eco-friendly digital future.”</em></p>
+
+    <h3>Page 2 – Technology & Blockchain</h3>
+    <ul>
+      <li><strong>Blockchain:</strong> Built on Polygon — scalable, fast, and eco-efficient.</li>
+      <li><strong>Smart Contracts:</strong> Secure, modular, transparent, and externally audited.</li>
+      <li><strong>Ecosystem Features:</strong> NFT Minting, Staking, Governance DAO.</li>
+      <li><strong>Security & Transparency:</strong> Open-source GitHub repository & decentralized governance.</li>
+    </ul>
+
+    <h3>Page 3 – Tokenomics</h3>
+    <table>
+      <tr><th>Allocation</th><th>Percentage</th><th>Purpose</th></tr>
+      <tr><td>💧 Liquidity Pool</td><td>40%</td><td>Initial DEX liquidity & stability</td></tr>
+      <tr><td>🌱 Community & Airdrop</td><td>25%</td><td>Rewards for early supporters</td></tr>
+      <tr><td>⚙️ Development</td><td>15%</td><td>Expansion & eco partnerships</td></tr>
+      <tr><td>👥 Team & Advisors</td><td>10%</td><td>Long-term incentives</td></tr>
+      <tr><td>🏦 Sustainability Fund</td><td>10%</td><td>Green reforestation programs</td></tr>
+    </table>
+    <p><strong>Total Supply:</strong> 100,000,000 TSG • <strong>Blockchain:</strong> Polygon (MATIC)</p>
+
+    <h3>Page 4 – Roadmap</h3>
+    <ul>
+      <li><strong>Q1 2025:</strong> Conceptualization & whitepaper draft</li>
+      <li><strong>Q2 2025:</strong> Smart contract development & audit</li>
+      <li><strong>Q3 2025:</strong> Token launch & NFT Tree Collection</li>
+      <li><strong>Q4 2025:</strong> Staking platform & DAO voting</li>
+      <li><strong>2026+:</strong> Ecosystem expansion & global sustainability programs</li>
+    </ul>
+
+    <h3>Page 5 – Team & Contact</h3>
+    <p>Developed by blockchain engineers, innovators, and green energy advocates merging technology and nature.</p>
+    <p><strong>Official Links:</strong><br>
+    🌐 <a href="https://treesoulgenesis-cell.github.io/Tree-soul-Genesis-Version-1/" target="_blank">Website v1</a><br>
+    🐦 <a href="https://x.com/tree_genesis" target="_blank">Twitter</a><br>
+    💻 <a href="https://github.com/treesoulgenesis-cell" target="_blank">GitHub</a></p>
+  </section>
+</main>
+
+<footer>
+  © 2025 Tree Soul Genesis — Empowering the Green Future on Blockchain.
+</footer>
+
+<script>
+  // Efek partikel energi hijau cyber
+  const c = document.getElementById("particles");
+  const ctx = c.getContext("2d");
+  let particles = [];
+
+  function resize() {
+    c.width = window.innerWidth;
+    c.height = window.innerHeight;
+  }
+  window.addEventListener("resize", resize);
+  resize();
+
+  class Particle {
+    constructor() {
+      this.x = Math.random() * c.width;
+      this.y = Math.random() * c.height;
+      this.size = Math.random() * 2 + 1;
+      this.speedX = Math.random() * 1 - 0.5;
+      this.speedY = Math.random() * 1 - 0.5;
+      this.alpha = Math.random();
+    }
+    update() {
+      this.x += this.speedX;
+      this.y += this.speedY;
+      if (this.x < 0 || this.x > c.width) this.speedX *= -1;
+      if (this.y < 0 || this.y > c.height) this.speedY *= -1;
+    }
+    draw() {
+      ctx.beginPath();
+      ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(0, 255, 100," + this.alpha + ")";
+      ctx.fill();
+    }
+  }
+
+  function init() {
+    particles = [];
+    for (let i = 0; i < 120; i++) {
+      particles.push(new Particle());
+    }
+  }
+
+  function animate() {
+    ctx.clearRect(0, 0, c.width, c.height);
+    for (let i = 0; i < particles.length; i++) {
+      particles[i].update();
+      particles[i].draw();
+    }
+    requestAnimationFrame(animate);
+  }
+
+  init();
+  animate();
+</script>
+</body>
+</html>
